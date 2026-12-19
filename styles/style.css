@@ -170,10 +170,6 @@ ol {
   opacity: 1;
 }
 
-.search-form__fieldset {
-  border: none;
-}
-
 .search-form__label:has(:focus-visible) {
   outline: 1px solid #fff;
 }
